@@ -2,7 +2,7 @@ module github.com/gmcabrita/jsonfile
 
 go 1.27
 
-toolchain go1.27.0
+toolchain go1.27.5
 
 require hegel.dev/go/hegel v0.11.0
 
